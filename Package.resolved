@@ -1,5 +1,5 @@
 {
-  "originHash" : "85d7e32e277b9762c563d2c7be857c73b2aa6b727f8ca3f16333f494a6c73d0b",
+  "originHash" : "add028895f350bb6c40bf9b7347bee99742c6b7ec6802d91bc878224e977ccb0",
   "pins" : [
     {
       "identity" : "http-client",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/gohanlon/swift-memberwise-init-macro.git",
       "state" : {
-        "revision" : "d0fb82bb6638051524214fb54524bfcd876735a1",
-        "version" : "0.6.0"
+        "revision" : "523739c8231271f3e4dc4dce4b59225528c46597",
+        "version" : "1.0.0"
       }
     },
     {
