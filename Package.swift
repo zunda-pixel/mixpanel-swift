@@ -17,7 +17,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/apple/swift-http-types", from: "1.3.0"),
     .package(url: "https://github.com/zunda-pixel/http-client", from: "0.3.0"),
-    .package(url: "https://github.com/gohanlon/swift-memberwise-init-macro.git", from: "0.5.2"),
+    .package(url: "https://github.com/gohanlon/swift-memberwise-init-macro.git", from: "1.0.0"),
   ],
   targets: [
     .target(
